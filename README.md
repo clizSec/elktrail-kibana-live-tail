@@ -18,6 +18,12 @@ Kibana 9.0 removed the Logs Stream page and its Stream live button. Discover is 
 - Several searches in tabs, each with its own Live and Pause
 - Scroll up to load older lines, or open the same search in Discover
 
+## How to use it
+
+1. Install ELKTrail, then open Kibana and sign in
+2. Click the ELKTrail icon to open the side panel, then press the Live button
+3. Type a search, or click any value in a line to filter on it
+
 ## Requirements
 
 - Google Chrome, and Kibana open and signed in
@@ -25,7 +31,10 @@ Kibana 9.0 removed the Logs Stream page and its Stream live button. Discover is 
 
 ## Privacy
 
-It uses the Kibana session you already have: no API keys and no account. Logs stay in your browser's memory and are never sent to the developer. [Privacy policy](https://www.clizsec.com/en/elktrail/privacy)
+- Runs in your browser. No account, no API keys and no analytics
+- It talks only to your own Kibana, using the session you are already signed in with
+- Logs stay in the browser's memory. They are never saved to disk or sent to the developer
+- Read the full [privacy policy](https://www.clizsec.com/en/elktrail/privacy)
 
 ## Questions and bugs
 
