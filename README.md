@@ -29,7 +29,7 @@ Kibana 9.0 removed the Logs Stream page and its Stream live button. Discover is 
 ## Requirements
 
 - Google Chrome, and Kibana open and signed in
-- Elastic Cloud on AWS or Kibana on localhost. Kibana on your own domain works from version 1.7.0
+- Elastic Cloud, Kibana on your own domain, or Kibana on localhost. Your own domain needs ELKTrail 1.7.0 or newer, and Chrome asks you to allow that one site
 
 ## Privacy
 
