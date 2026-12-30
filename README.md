@@ -1,0 +1,34 @@
+# ELKTrail: Live Tail & Log Viewer for Kibana
+
+**A free Chrome extension that streams your Kibana logs live, like tail -f.** Watch, search and filter logs in the side panel while you work in other tabs.
+
+[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/epfaoiejniggbngjfdmekdhacacfgiai) | [Website](https://www.clizsec.com/en/projects/elktrail) | [How to live tail logs in Kibana 9](https://www.clizsec.com/en/projects/elktrail/kibana-live-tail)
+
+![ELKTrail showing live log lines from Kibana](elktrail.png)
+
+## Why
+
+Kibana 9.0 removed the Logs Stream page and its Stream live button. Discover is good for investigating, but it reloads results instead of following them. ELKTrail adds new lines to a running list.
+
+## What it does
+
+- New lines every second, adjustable from 0.5 to 30 seconds
+- Search by typing: words, "exact phrases", -exclude, host:web, AND / OR. KQL and Lucene work too
+- Click a host, severity or request ID to filter on it
+- Several searches in tabs, each with its own Live and Pause
+- Scroll up to load older lines, or open the same search in Discover
+
+## Requirements
+
+- Google Chrome, and Kibana open and signed in
+- Elastic Cloud on AWS or Kibana on localhost. Kibana on your own domain works from version 1.7.0
+
+## Privacy
+
+It uses the Kibana session you already have: no API keys and no account. Logs stay in your browser's memory and are never sent to the developer. [Privacy policy](https://www.clizsec.com/en/elktrail/privacy)
+
+## Questions and bugs
+
+Open an issue here or write to hello@clizsec.com. Please remove private data from logs and screenshots first. The source code is not published in this repository.
+
+Made by [Mark Liapustin (clizSec)](https://www.clizsec.com). Independent project, not affiliated with or endorsed by Elastic.
