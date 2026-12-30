@@ -1,5 +1,7 @@
 # ELKTrail: Live Tail & Log Viewer for Kibana
 
+![ELKTrail: Stop refreshing Kibana. Live log lines every second, right in Chrome.](banner.png)
+
 **A free Chrome extension that streams your Kibana logs live, like tail -f.** Watch, search and filter logs in the side panel while you work in other tabs.
 
 [Install from the Chrome Web Store](https://chromewebstore.google.com/detail/epfaoiejniggbngjfdmekdhacacfgiai) | [Website](https://www.clizsec.com/en/projects/elktrail) | [How to live tail logs in Kibana 9](https://www.clizsec.com/en/projects/elktrail/kibana-live-tail)
